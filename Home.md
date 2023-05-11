@@ -1,2 +1,4 @@
 Welcome to the HellCultIvator wiki!
-https://miro.com/app/board/uXjVMJwazWE=/
+
+Notizen und Ideen sind hier zu finden https://miro.com/app/board/uXjVMJwazWE=/
+
