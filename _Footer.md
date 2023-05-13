@@ -1,1 +1,1 @@
-This is a footer
+Notizen und Ideen sind hier zu finden https://miro.com/app/board/uXjVMJwazWE=/
