@@ -22,5 +22,3 @@ Zusammengefasst kann man das Spiel so beschreiben:
 * Man könnte die Samen auch leuchten lassen um sie leichter zu finden
 * Ein Baum erhellt die Welt
 
-Notizen und Ideen sind hier zu finden https://miro.com/app/board/uXjVMJwazWE=/
-
