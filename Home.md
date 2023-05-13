@@ -16,8 +16,11 @@ Zusammengefasst kann man das Spiel so beschreiben:
 * Wurde eine bestimmte Anzahl von Bäumen gepflanzt, ist das Level erfolgreich abgeschlossen
 * Es gibt keine Begrenzung von Versuchen für den Spieler
 * Bäume können es ermöglichen weitere Bereiche des Levels zu erreichen
-* Z.B. durch Abkühlung der Lava oder über den Ast des Baumes können neue Bereiche des Levels erreicht werden
-* 
+* Z.B. durch Abkühlung der Lava oder über den Ast eines Baumes können neue Bereiche des Levels erreicht werden
+* Das Level an sich ist eher dunkel gehalten.
+* Lichtquellen können z.B. sein Lava und Feuer
+* Man könnte die Samen auch leuchten lassen um sie leichter zu finden
+* Ein Baum erhellt die Welt
 
 Notizen und Ideen sind hier zu finden https://miro.com/app/board/uXjVMJwazWE=/
 
