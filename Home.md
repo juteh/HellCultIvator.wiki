@@ -1,4 +1,4 @@
-Willkommen zum HellCultIvator wiki!
+## Willkommen zum HellCultIvator wiki!
 
 Ein Spiel in dem der Spieler durch das Aufsammeln von Samen Bäume Pflanzen kann und das in der HÖLLE!
 
